@@ -5,7 +5,10 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "scrape": "node scraper.js",
+    "scrape:dry": "node scraper.js --dry-run",
+    "scrape:test": "node scraper.js --limit=5 --locations=\"Chicago, IL;Dallas, TX\""
   },
   "dependencies": {
     "apify-client": "^2.9.3",

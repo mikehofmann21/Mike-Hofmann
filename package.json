@@ -1,0 +1,14 @@
+{
+  "name": "mike-hofmann-apify",
+  "version": "1.0.0",
+  "description": "Apify integration project",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "apify-client": "^2.9.3",
+    "dotenv": "^16.4.5"
+  }
+}

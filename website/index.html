@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chicago Show</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo">Chicago Show</a>
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact" class="btn btn--sm">Contact Us</a></li>
+      </ul>
+      <button class="nav__toggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero__inner">
+      <h1 class="hero__title">Experience the<br /><span>Magic of Chicago</span></h1>
+      <p class="hero__sub">World-class entertainment, unforgettable performances, and the heart of the Midwest — all in one place.</p>
+      <div class="hero__cta">
+        <a href="#contact" class="btn">Get Tickets</a>
+        <a href="#about" class="btn btn--ghost">Learn More</a>
+      </div>
+    </div>
+    <div class="hero__bg-overlay"></div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section__title">About Chicago Show</h2>
+      <p class="section__lead">Chicago Show is the premier destination for live entertainment in the heart of Chicago, Illinois. From dazzling stage productions to intimate live music nights, we bring stories to life.</p>
+      <div class="cards">
+        <div class="card">
+          <div class="card__icon">🎭</div>
+          <h3>Live Theater</h3>
+          <p>Award-winning productions performed by world-class talent on our state-of-the-art stage.</p>
+        </div>
+        <div class="card">
+          <div class="card__icon">🎵</div>
+          <h3>Live Music</h3>
+          <p>Nightly performances spanning jazz, blues, rock, and classical — Chicago's rich musical heritage, live.</p>
+        </div>
+        <div class="card">
+          <div class="card__icon">🎤</div>
+          <h3>Comedy &amp; Improv</h3>
+          <p>Chicago is the home of improv comedy. Our stage features the city's best comedic talent every week.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section section--alt" id="services">
+    <div class="container">
+      <h2 class="section__title">What We Offer</h2>
+      <div class="services">
+        <div class="service">
+          <span class="service__number">01</span>
+          <div>
+            <h3>Individual Tickets</h3>
+            <p>Single-show tickets available online and at the box office. Easy booking, instant confirmation.</p>
+          </div>
+        </div>
+        <div class="service">
+          <span class="service__number">02</span>
+          <div>
+            <h3>Season Passes</h3>
+            <p>Unlimited access to all regular-season shows at a discounted annual rate.</p>
+          </div>
+        </div>
+        <div class="service">
+          <span class="service__number">03</span>
+          <div>
+            <h3>Group &amp; Corporate Events</h3>
+            <p>Private bookings, team outings, and corporate event packages tailored to your group size.</p>
+          </div>
+        </div>
+        <div class="service">
+          <span class="service__number">04</span>
+          <div>
+            <h3>VIP Experiences</h3>
+            <p>Backstage tours, meet-and-greets, premium seating, and curated dining packages.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <h2 class="section__title">What People Are Saying</h2>
+      <div class="testimonials">
+        <blockquote class="testimonial">
+          <p>"An absolutely breathtaking experience. The production quality rivals anything on Broadway — right here in Chicago!"</p>
+          <footer>— Sarah M., Season Pass Holder</footer>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>"We brought our whole team for a corporate night out. The VIP package was seamless and everyone had an incredible time."</p>
+          <footer>— James R., Corporate Client</footer>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>"Chicago Show has become our family's favorite Friday-night tradition. Every show is a new adventure."</p>
+          <footer>— Linda &amp; Tom K., Regular Attendees</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section--alt" id="contact">
+    <div class="container contact__wrap">
+      <div class="contact__info">
+        <h2 class="section__title">Get In Touch</h2>
+        <p>Have questions about tickets, events, or group bookings? We'd love to hear from you.</p>
+        <ul class="contact__details">
+          <li>📍 123 N. State Street, Chicago, IL 60601</li>
+          <li>📞 (312) 555-0100</li>
+          <li>✉️ hello@chicagoshow.com</li>
+        </ul>
+      </div>
+      <form class="form" id="contactForm">
+        <div class="form__group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+        <div class="form__group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" required />
+        </div>
+        <div class="form__group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="Tickets / Group booking / Other" />
+        </div>
+        <div class="form__group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="How can we help?" required></textarea>
+        </div>
+        <button type="submit" class="btn">Send Message</button>
+        <p class="form__success" id="formSuccess">Thanks! We'll be in touch soon.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>&copy; 2026 Chicago Show. All rights reserved.</span>
+      <ul class="footer__links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
